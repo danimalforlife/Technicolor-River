@@ -4362,6 +4362,37 @@ assets:
   source:
   - name: remastered/obj/N_EX760_BTL.a.us/-17.dds
 
+###Boat Escape Graphics###
+- name: remastered/msn/us/WI02_MS103.bar/US_WI02_MS103_bar0.png
+  package: kh2_fifth
+  method: copy
+  source:
+  - name: remastered/msn/us/WI02_MS103.bar/US_WI02_MS103_bar0.png
+
+- name: remastered/msn/fr/WI02_MS103.bar/FR_WI02_MS103_bar0.png
+  package: kh2_fifth
+  method: copy
+  source:
+  - name: remastered/msn/fr/WI02_MS103.bar/FR_WI02_MS103_bar0.png
+
+- name: remastered/msn/gr/WI02_MS103.bar/GR_WI02_MS103_bar0.png
+  package: kh2_fifth
+  method: copy
+  source:
+  - name: remastered/msn/gr/WI02_MS103.bar/GR_WI02_MS103_bar0.png
+
+- name: remastered/msn/it/WI02_MS103.bar/IT_WI02_MS103_bar0.png
+  package: kh2_fifth
+  method: copy
+  source:
+  - name: remastered/msn/it/WI02_MS103.bar/IT_WI02_MS103_bar0.png
+
+- name: remastered/msn/sp/WI02_MS103.bar/SP_WI02_MS103_bar0.png
+  package: kh2_fifth
+  method: copy
+  source:
+  - name: remastered/msn/sp/WI02_MS103.bar/SP_WI02_MS103_bar0.png
+
 
 ###Sora's Weapons###
 
@@ -5022,37 +5053,62 @@ assets:
   source:
   - name: remastered/menu/us/save.2ld/US_save_2ld2.png
 
-###fm sub-folder###
+###fm & other language sub-folder###
 - name: remastered/menu/fm/save.2ld/-2.png
-  package: kh2_fifth
+  package: kh2_first
   method: copy
   source:
   - name: remastered/menu/fm/save.2ld/-2.png
 - name: remastered/menu/fm/save.2ld/US_save_2ld2.png
-  package: kh2_fifth
+  package: kh2_first
   method: copy
   source:
   - name: remastered/menu/fm/save.2ld/US_save_2ld2.png
 - name: remastered/menu/fm/save.2ld/FR_save_2ld2.png
-  package: kh2_fifth
+  package: kh2_first
   method: copy
   source:
   - name: remastered/menu/fm/save.2ld/FR_save_2ld2.png
+- name: remastered/menu/fr/save.2ld/FR_save_2ld2.png
+  package: kh2_first
+  method: copy
+  source:
+  - name: remastered/menu/fr/save.2ld/FR_save_2ld2.png
 - name: remastered/menu/fm/save.2ld/GR_save_2ld2.png
-  package: kh2_fifth
+  package: kh2_first
   method: copy
   source:
   - name: remastered/menu/fm/save.2ld/GR_save_2ld2.png
+- name: remastered/menu/gr/save.2ld/GR_save_2ld2.png
+  package: kh2_first
+  method: copy
+  source:
+  - name: remastered/menu/gr/save.2ld/GR_save_2ld2.png
 - name: remastered/menu/fm/save.2ld/IT_save_2ld2.png
-  package: kh2_fifth
+  package: kh2_first
   method: copy
   source:
   - name: remastered/menu/fm/save.2ld/IT_save_2ld2.png
+- name: remastered/menu/it/save.2ld/IT_save_2ld2.png
+  package: kh2_first
+  method: copy
+  source:
+  - name: remastered/menu/it/save.2ld/IT_save_2ld2.png
 - name: remastered/menu/fm/save.2ld/SP_save_2ld2.png
-  package: kh2_fifth
+  package: kh2_first
   method: copy
   source:
   - name: remastered/menu/fm/save.2ld/SP_save_2ld2.png
+- name: remastered/menu/sp/save.2ld/SP_save_2ld2.png
+  package: kh2_first
+  method: copy
+  source:
+  - name: remastered/menu/sp/save.2ld/SP_save_2ld2.png
+- name: remastered/menu/uk/save.2ld/UK_save_2ld2.png
+  package: kh2_fifth
+  method: copy
+  source:
+  - name: remastered/menu/uk/save.2ld/UK_save_2ld2.png
 
 
 
