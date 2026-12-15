@@ -5145,8 +5145,26 @@ assets:
   method: copy
   source:
   - name: remastered/field2d/us/wi0command.2dd/US_wi0command_2dd0.png
-
-
+- name: remastered/field2d/fr/wi0command.2dd/FR_wi0command_2dd0.png
+  package: kh2_fifth
+  method: copy
+  source:
+  - name: remastered/field2d/fr/wi0command.2dd/FR_wi0command_2dd0.png
+- name: remastered/field2d/gr/wi0command.2dd/GR_wi0command_2dd0.png
+  package: kh2_fifth
+  method: copy
+  source:
+  - name: remastered/field2d/gr/wi0command.2dd/GR_wi0command_2dd0.png
+- name: remastered/field2d/it/wi0command.2dd/IT_wi0command_2dd0.png
+  package: kh2_fifth
+  method: copy
+  source:
+  - name: remastered/field2d/it/wi0command.2dd/IT_wi0command_2dd0.png
+- name: remastered/field2d/sp/wi0command.2dd/SP_wi0command_2dd0.png
+  package: kh2_fifth
+  method: copy
+  source:
+  - name: remastered/field2d/sp/wi0command.2dd/SP_wi0command_2dd0.png
 
 
 
